@@ -30,11 +30,10 @@ The app focuses on **backend functionality, security, and real-time data**, whil
 
 ## 📸 Screenshots *(mock data for testing/demo)*
 <p float="left">
-  <a href="screenshots/clockin.png"><img src="screenshots/clockin.png" width="120" style="margin-right:10px"/></a>
-  <a href="screenshots/notes.png"><img src="screenshots/notes.png" width="120" style="margin-right:10px"/></a>
-  <a href="screenshots/shared-notes.png"><img src="screenshots/shared-notes.png" width="120" style="margin-right:10px"/></a>
-  <a href="screenshots/schedule.png"><img src="screenshots/schedule.png" width="120" style="margin-right:10px"/></a>
-  <a href="screenshots/auditlogs.png"><img src="screenshots/auditlogs.png" width="120"/></a>
+  <a href="screenshots/lc-homescreen.jpg"><img src="screenshots/lc-homescreen.jpg" width="120" style="margin-right:10px"/></a>
+  <a href="screenshots/lc-daily events.jpg"><img src="screenshots/lc-daily events.jpg" width="120" style="margin-right:10px"/></a>
+  <a href="screenshots/lc-schedule.jpg"><img src="screenshots/lc-schedule.jpg" width="120"/></a>
+
 </p>
 
 
